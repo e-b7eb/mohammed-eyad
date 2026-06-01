@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>موقع السيارات الألمانية</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="b.css" />
+</head>
+<body>
+
+  <header>
+    <div class="logo">🚗 السيارات الألمانية</div>
+    <nav>
+      <button class="nav-btn active" onclick="showPage('home', this)">الرئيسية</button>
+      <button class="nav-btn" onclick="showPage('mercedes', this)">مرسيدس</button>
+      <button class="nav-btn" onclick="showPage('bmw', this)">بي ام دبليو</button>
+    </nav>
+  </header>
+
+  <!-- HOME -->
+  <div id="page-home" class="page active">
+    <section class="hero">
+      <h1>موقع السيارات الألمانية</h1>
+      <p>اكتشف أبرز وأفخم السيارات الألمانية في العالم</p>
+      <div class="hero-btns">
+        <button class="btn btn-mercedes" onclick="showPage('mercedes', document.querySelectorAll('.nav-btn')[1])">مرسيدس بنز</button>
+        <button class="btn btn-bmw" onclick="showPage('bmw', document.querySelectorAll('.nav-btn')[2])">بي ام دبليو</button>
+      </div>
+      <div class="hero-flag"><span>🇩🇪</span><p>صُنع في ألمانيا</p></div>
+    </section>
+    <section class="brands">
+      <h2 class="section-title">العلامات التجارية</h2>
+      <div class="brands-grid">
+        <div class="brand-card mercedes" onclick="showPage('mercedes', document.querySelectorAll('.nav-btn')[1])">
+          <div class="brand-icon">⭐</div>
+          <h3>مرسيدس بنز</h3>
+          <p>الفخامة والأناقة منذ عام 1926</p>
+          <div class="go">استكشف الآن ←</div>
+        </div>
+        <div class="brand-card bmw" onclick="showPage('bmw', document.querySelectorAll('.nav-btn')[2])">
+          <div class="brand-icon">🔵</div>
+          <h3>بي ام دبليو</h3>
+          <p>متعة القيادة منذ عام 1916</p>
+          <div class="go">استكشف الآن ←</div>
+        </div>
+      </div>
+    </section>
+    <footer>
+      <div class="footer-inner">
+        <div class="footer-col">
+          <h4>🚗 السيارات الألمانية</h4>
+          <p>موقع تعليمي لمادة تقنية رقمية</p>
+          <p>📞 للتواصل: <strong>0570174493</strong></p>
+        </div>
+        <div class="footer-col">
+          <h4>👥 مجموعة محبين راشد</h4>
+          <ul>
+            <li>محمد اياد</li><li>احمد عبد الاله</li>
+            <li>راكان كاظم</li><li>عمار توفيق</li><li>علي عبد الله</li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>🔗 روابط سريعة</h4>
+          <ul>
+            <li><a onclick="showPage('home', document.querySelectorAll('.nav-btn')[0])">الرئيسية</a></li>
+            <li><a onclick="showPage('mercedes', document.querySelectorAll('.nav-btn')[1])">مرسيدس</a></li>
+            <li><a onclick="showPage('bmw', document.querySelectorAll('.nav-btn')[2])">بي ام دبليو</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">© 2025 موقع السيارات الألمانية — جميع الحقوق محفوظة</div>
+    </footer>
+  </div>
+
+  <!-- MERCEDES -->
+  <div id="page-mercedes" class="page">
+    <section class="page-hero mercedes-bg">
+      <div class="big-icon">⭐</div>
+      <h1>مرسيدس بنز</h1>
+      <p>الفخامة الألمانية الأصيلة منذ عام 1926</p>
+    </section>
+    <section class="cars-section">
+      <h2 class="section-title">أبرز موديلات مرسيدس بنز</h2>
+      <div class="cars-list">
+        <div class="car-card m-card">
+          <div class="car-emoji">🚘</div>
+          <div class="car-body">
+            <h3>مرسيدس S-Class</h3>
+            <span class="car-tag">سيدان فاخر</span>
+            <p>تُعدّ الـ S-Class تاجَ مرسيدس وأعلى نموذجاتها مكانةً. تجمع بين الراحة القصوى والتكنولوجيا المتطورة، مزودةً بمحرك V8 قوته 496 حصاناً، ونظام تعليق هوائي يضمن أنعم قيادة ممكنة.</p>
+            <div class="car-specs"><span>⚡ 496 حصان</span><span>🏎️ 0-100 في 4.4 ث</span><span>📅 2024</span></div>
+          </div>
+        </div>
+        <div class="car-card m-card">
+          <div class="car-emoji">🏎️</div>
+          <div class="car-body">
+            <h3>مرسيدس AMG GT</h3>
+            <span class="car-tag">سبورت احترافي</span>
+            <p>سيارة رياضية خالصة صُممت لمحبي الأداء العالي. تعمل بمحرك V8 بيتوربو بقوة 577 حصاناً. تقطع الصفر إلى مئة في 3.2 ثانية فقط، مما يجعلها ملكة المضمار.</p>
+            <div class="car-specs"><span>⚡ 577 حصان</span><span>🏎️ 0-100 في 3.2 ث</span><span>📅 2024</span></div>
+          </div>
+        </div>
+        <div class="car-card m-card">
+          <div class="car-emoji">🚙</div>
+          <div class="car-body">
+            <h3>مرسيدس GLE</h3>
+            <span class="car-tag">SUV فاخر</span>
+            <p>دفع رباعي فاخر يجمع بين المساحة الواسعة والأداء القوي. مزودة بمحرك 6 سلندر تيربو بقوة 362 حصاناً ونظام دفع رباعي 4MATIC. مثالية للعائلات.</p>
+            <div class="car-specs"><span>⚡ 362 حصان</span><span>🏎️ 0-100 في 5.7 ث</span><span>📅 2024</span></div>
+          </div>
+        </div>
+        <div class="car-card m-card">
+          <div class="car-emoji">🚗</div>
+          <div class="car-body">
+            <h3>مرسيدس C-Class</h3>
+            <span class="car-tag">سيدان متوسط</span>
+            <p>الخيار الأمثل لمن يريد الفخامة بسعر معقول نسبياً. تتميز بتصميمها الأنيق وقمرة قيادة مستوحاة من الـ S-Class، مع محرك 4 سلندر بقوة 255 حصاناً.</p>
+            <div class="car-specs"><span>⚡ 255 حصان</span><span>🏎️ 0-100 في 6.1 ث</span><span>📅 2024</span></div>
+          </div>
+        </div>
+        <div class="car-card m-card">
+          <div class="car-emoji">⚡</div>
+          <div class="car-body">
+            <h3>مرسيدس EQS</h3>
+            <span class="car-tag">كهربائي فاخر</span>
+            <p>سيدان كهربائية بالكامل بمدى يصل إلى 770 كيلومتراً بشحنة واحدة. تضم شاشة "هايبر سكرين" بطول 141 سم تمتد عبر لوحة القيادة بالكامل.</p>
+            <div class="car-specs"><span>⚡ 516 حصان</span><span>🔋 770 كم</span><span>📅 2024</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <footer>
+      <div class="footer-inner">
+        <div class="footer-col"><h4>🚗 السيارات الألمانية</h4><p>موقع تعليمي لمادة تقنية رقمية</p><p>📞 للتواصل: <strong>0570174493</strong></p></div>
+        <div class="footer-col"><h4>👥 مجموعة محبين راشد</h4><ul><li>محمد اياد</li><li>احمد عبد الاله</li><li>راكان كاظم</li><li>عمار توفيق</li><li>علي عبد الله</li></ul></div>
+        <div class="footer-col"><h4>🔗 روابط سريعة</h4><ul><li><a onclick="showPage('home', document.querySelectorAll('.nav-btn')[0])">الرئيسية</a></li><li><a onclick="showPage('mercedes', document.querySelectorAll('.nav-btn')[1])">مرسيدس</a></li><li><a onclick="showPage('bmw', document.querySelectorAll('.nav-btn')[2])">بي ام دبليو</a></li></ul></div>
+      </div>
+      <div class="footer-bottom">© 2025 موقع السيارات الألمانية — جميع الحقوق محفوظة</div>
+    </footer>
+  </div>
+
+  <!-- BMW -->
+  <div id="page-bmw" class="page">
+    <section class="page-hero bmw-bg">
+      <div class="big-icon">🔵</div>
+      <h1>بي ام دبليو</h1>
+      <p>متعة القيادة الحقيقية منذ عام 1916</p>
+    </section>
+    <section class="cars-section">
+      <h2 class="section-title">أبرز موديلات بي ام دبليو</h2>
+      <div class="cars-list">
+        <div class="car-card b-card">
+          <div class="car-emoji">🚘</div>
+          <div class="car-body">
+            <h3>بي ام دبليو 7 Series</h3>
+            <span class="car-tag">سيدان فاخر</span>
+            <p>قمة الفخامة في تشكيلة BMW. تتميز بتصميمها الجريء المميز بالشبك الضخم، ومحرك V8 بقوة 536 حصاناً مع أحدث تقنيات القيادة شبه الذاتية.</p>
+            <div class="car-specs"><span>⚡ 536 حصان</span><span>🏎️ 0-100 في 3.9 ث</span><span>📅 2024</span></div>
+          </div>
+        </div>
+        <div class="car-card b-card">
+          <div class="car-emoji">🏎️</div>
+          <div class="car-body">
+            <h3>بي ام دبليو M3</h3>
+            <span class="car-tag">سبورت احترافي</span>
+            <p>الأيقونة الرياضية الخالدة لـ BMW. محرك 6 سلندر مستقيم بيتوربو بقوة 503 حصاناً. أفضل توازن بين السيارة الرياضية اليومية والأداء المتطرف.</p>
+            <div class="car-specs"><span>⚡ 503 حصان</span><span>🏎️ 0-100 في 3.5 ث</span><span>📅 2024</span></div>
+          </div>
+        </div>
+        <div class="car-card b-card">
+          <div class="car-emoji">🚙</div>
+          <div class="car-body">
+            <h3>بي ام دبليو X5</h3>
+            <span class="car-tag">SUV فاخر</span>
+            <p>من أكثر سيارات الدفع الرباعي شعبيةً في العالم. محرك V8 بقوة 523 حصاناً ونظام دفع رباعي xDrive لتحكم مثالي في كل الطرق.</p>
+            <div class="car-specs"><span>⚡ 523 حصان</span><span>🏎️ 0-100 في 3.8 ث</span><span>📅 2024</span></div>
+          </div>
+        </div>
+        <div class="car-card b-card">
+          <div class="car-emoji">🚗</div>
+          <div class="car-body">
+            <h3>بي ام دبليو 3 Series</h3>
+            <span class="car-tag">سيدان متوسط</span>
+            <p>الأكثر مبيعاً لـ BMW وبحق لقب "أفضل سيارة رياضية للاستخدام اليومي". توازن مثالي بين الديناميكية والاقتصاد مع محرك 4 سلندر بقوة 255 حصاناً.</p>
+            <div class="car-specs"><span>⚡ 255 حصان</span><span>🏎️ 0-100 في 5.8 ث</span><span>📅 2024</span></div>
+          </div>
+        </div>
+        <div class="car-card b-card">
+          <div class="car-emoji">⚡</div>
+          <div class="car-body">
+            <h3>بي ام دبليو i7</h3>
+            <span class="car-tag">كهربائي فاخر</span>
+            <p>النسخة الكهربائية الكاملة من سيدان الفخامة 7 Series. بقوة 536 حصاناً ومدى 625 كم، مع شاشة سينمائية خلفية بحجم 31 بوصة.</p>
+            <div class="car-specs"><span>⚡ 536 حصان</span><span>🔋 625 كم</span><span>📅 2024</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <footer>
+      <div class="footer-inner">
+        <div class="footer-col"><h4>🚗 السيارات الألمانية</h4><p>موقع تعليمي لمادة تقنية رقمية</p><p>📞 للتواصل: <strong>0570174493</strong></p></div>
+        <div class="footer-col"><h4>👥 مجموعة محبين راشد</h4><ul><li>محمد اياد</li><li>احمد عبد الاله</li><li>راكان كاظم</li><li>عمار توفيق</li><li>علي عبد الله</li></ul></div>
+        <div class="footer-col"><h4>🔗 روابط سريعة</h4><ul><li><a onclick="showPage('home', document.querySelectorAll('.nav-btn')[0])">الرئيسية</a></li><li><a onclick="showPage('mercedes', document.querySelectorAll('.nav-btn')[1])">مرسيدس</a></li><li><a onclick="showPage('bmw', document.querySelectorAll('.nav-btn')[2])">بي ام دبليو</a></li></ul></div>
+      </div>
+      <div class="footer-bottom">© 2025 موقع السيارات الألمانية — جميع الحقوق محفوظة</div>
+    </footer>
+  </div>
+
+  <script src="myscript.js"></script>
+</body>
+</html>
